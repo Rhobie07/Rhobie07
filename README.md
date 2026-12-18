@@ -1,108 +1,51 @@
-<h1 align="center">Hi 👋, I'm Robert Camarillo</h1>
+# Robert Camarillo
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rhobie07&label=Profile%20views&color=0e75b6&style=flat" alt="rhobie07" />
-</p>
+**Flutter & web developer** · Dart, React, TypeScript & Next.js
 
-# 💫 About Me:
-A Front-End Developer with growing expertise in **web and mobile app development**. I enjoy crafting **beautiful, intuitive, and high-performance user interfaces** that improve user experience across platforms.
+I build ride-hailing and delivery apps for passengers, drivers, and dispatch teams. At UTOL, I’ve worked on both sides of a ride, from choosing a pickup point to finding the trip receipt. I also build the web tools that help teams manage bookings, payments, and registrations.
 
-🔹 **What I Do**  
-✨ Build responsive and interactive **web applications using React**  
-📱 Develop **cross-platform mobile apps using Flutter**  
-🎨 Focus on **UI/UX design, smooth animations, and modern interfaces**
+[Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#open-source-contributions) · [Projects](#selected-projects) · [Tools](#tools-i-use)
 
-🔹 **What I'm Learning**  
-🚀 Strengthening my skills in **Flutter & Riverpod for state management**  
-⚛️ Improving my knowledge in **React JS & TypeScript** for scalable web apps  
-📡 Exploring **backend integrations and APIs for mobile and web applications**  
-🎯 Optimizing **performance, responsiveness, and clean architecture**
+## Open Source Contributions
 
-🔹 **What I Love**  
-💡 Solving problems with **clean, maintainable code**  
-🎨 Designing **modern and engaging user interfaces**  
-🔧 Exploring **new frameworks, tools, and technologies**
+**[Ably Pub/Sub for Flutter · PR #616](https://github.com/ably/ably-pubsub-flutter/pull/616)** — Merged
 
----
+I tightened type checks in the Android Java bridge that passes messages between Flutter and the native SDK. That eliminated **52 compiler warnings** without changing the message format. Both debug and release builds passed with warnings treated as errors.
 
-# Open Source Contributions
+## What I worked on at UTOL
 
-**Ably Pub/Sub for Flutter** · [PR #616](https://github.com/ably/ably-pubsub-flutter/pull/616) (merged)  
-I improved type safety in the plugin’s Android Java bridge, eliminating 52 compiler warnings without changing the wire format.
+- **Passenger app** — Improved route search, pickup pin confirmation, live tracking, and in-trip chat. Worked on vouchers, fare details, ratings, receipts, rebooking, and trip sharing.
+- **Driver app** — Built fleet invitations and membership screens, rewards, and referrals. Adapted ride offers, pickup instructions, wallet forms, and SOS controls for different screen sizes.
+- **Dispatch console** — Fixed a touch interaction that lost a selected place when the search field lost focus. Preserved waiting bookings and discounted fares as dispatchers moved through a booking.
+- **Driver registration** — Connected vehicle selection to a catalog, improved session recovery, and showed applicants which fields to correct when validation failed.
+- **Business and admin dashboards** — Built booking filters and payout history, connected commission APIs, and worked on payment and voucher logs, cash-outs, support tickets, vehicle management, and employee records.
 
----
+### Reliability and testing
 
-# 💻 Tech Stack:
-<p align="center"> 
-  <a href="https://developer.android.com" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="40" height="40"/> 
-  </a>
+I moved large map responses off Flutter’s UI isolate, added privacy-conscious crash reporting, and migrated iOS plugins to Swift Package Manager. I also set up Widgetbook previews and visual regression tests for passenger receipts and driver offer countdowns, plus Playwright tests for dispatch and registration.
 
-  <a href="https://react.dev/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40"/> 
-  </a>
+## Delivery and payments
 
-  <a href="https://www.typescriptlang.org/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40"/> 
-  </a>
+For a separate delivery app, I animated the driver’s progress along the route, added wallet payments and post-delivery tips, and combined activity history into one feed. I also integrated push notifications and added permission prompts and connectivity notices.
 
-  <a href="https://dart.dev" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" width="40" height="40"/> 
-  </a> 
+## Selected projects
 
-  <a href="https://flutter.dev" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="40" height="40"/> 
-  </a> 
+| Project | What I built |
+| --- | --- |
+| **AniPhonics** · [Android](https://github.com/Rhobie07/Aniphonics) / [Flutter](https://github.com/Rhobie07/AniPhonics2.0) | Animal names and sounds, matching games, memory levels, and sliding puzzles in Java and Dart. |
+| [Blog & Forum](https://github.com/Rhobie07/blog_forum_application) | A Flutter and Supabase community app with sign-in, image posts, media galleries, and threaded comments. |
+| [Travel Expenses](https://github.com/Rhobie07/mini_travel_expense_app) | A Flutter expense tracker with sign-in, expense entry and history, a mock REST API, and repository and model tests. |
+| [React e-commerce exercises](https://github.com/Rhobie07/React-course) | Product browsing, cart quantities, checkout totals, and tests for shopping interactions and payment calculations. |
+| [Flutter web gallery](https://github.com/Rhobie07/SampleWebHomePage2) | An animated photo carousel with autoplay, manual navigation, and map directions. |
 
-  <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40"/> 
-  </a> 
+## Tools I use
 
-  <a href="https://www.w3schools.com/css/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://www.w3schools.com/cs/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://www.java.com" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> 
-    <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://www.figma.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40" height="40"/> 
-  </a> 
-
-  <a href="https://github.com/" target="_blank"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="40" height="40"/> 
-  </a> 
-</p>
-
-<br/>
-
-# 📊 GitHub Stats:
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rhobie07&theme=dark&hide_border=false&include_all_commits=false&count_private=false" /><br/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Rhobie07&theme=dark&hide_border=false" /><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rhobie07&theme=dark&hide_border=false&layout=compact" />
-</div>
-
-# 🏆 Trophies:
-<p align="left">
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-<img src="https://github-profile-trophy.vercel.app/?username=rhobie07" alt="rhobie07"/>
-</a>
-</p>
-
----
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+| Area | Technologies |
+| --- | --- |
+| Mobile | Flutter, Dart, Java, Kotlin, Swift, Riverpod, Provider, GoRouter, AutoRoute, GetIt |
+| Web | React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, React Hook Form, Zod, Vite |
+| APIs & data | REST, Dio, HTTP, Freezed, json_serializable, Supabase, SharedPreferences, JSON Server, SQL Server |
+| Other languages | C# |
+| Maps & live updates | Google Maps, Geolocator, route polylines, Ably Pub/Sub, Firebase Cloud Messaging, local notifications |
+| Quality & monitoring | Flutter unit, widget, golden, and integration tests, Widgetbook, Playwright, Vitest, React Testing Library, Firebase Crashlytics, Firebase Performance Monitoring, Sentry |
+| Design & delivery | Figma, Git, GitHub Actions, GitHub Pages, Dependabot, mise, Gradle, Swift Package Manager |
