@@ -67,9 +67,7 @@ For a separate delivery app, I animated the driver’s progress along the route,
 </p>
 
 <p align="center">
-  <strong>Private repository activity</strong><br>
-  <strong>1,619</strong> commits on default branches &nbsp;·&nbsp; <strong>487</strong> pull requests opened<br>
-  <sub>Dec 14, 2025 – Dec 18, 2026 · Updated daily · Includes open, closed, and merged PRs</sub>
+  <img src="./assets/private-activity.svg" alt="Private repository activity: commits on default branches and pull requests opened across all states, updated daily">
 </p>
 
 <p align="center">
