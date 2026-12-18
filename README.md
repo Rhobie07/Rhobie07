@@ -25,6 +25,13 @@ A Front-End Developer with growing expertise in **web and mobile app development
 
 ---
 
+# Open Source Contributions
+
+**Ably Pub/Sub for Flutter** · [PR #616](https://github.com/ably/ably-pubsub-flutter/pull/616) (merged)  
+I improved type safety in the plugin’s Android Java bridge, eliminating 52 compiler warnings without changing the wire format.
+
+---
+
 # 💻 Tech Stack:
 <p align="center"> 
   <a href="https://developer.android.com" target="_blank"> 
