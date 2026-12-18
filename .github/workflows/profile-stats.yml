@@ -1,0 +1,68 @@
+name: Refresh profile stats
+on:
+  schedule:
+    - cron: '23 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Render public and anonymous contribution counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # The repository token can see anonymous totals, not private project activity.
+          stats=$(gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar { totalContributions }
+                  restrictedContributionsCount
+                  totalCommitContributions
+                  totalPullRequestContributions
+                  totalIssueContributions
+                  totalPullRequestReviewContributions
+                }
+              }
+            }' --jq '.data.user.contributionsCollection')
+          values=$(jq -er '[.contributionCalendar.totalContributions, .restrictedContributionsCount,
+            .totalCommitContributions, .totalPullRequestContributions, .totalIssueContributions,
+            .totalPullRequestReviewContributions] | select(all(type == "number")) | @tsv' <<< "$stats")
+          read -r total private commits prs issues reviews <<< "$values"
+          public=$((total - private))
+          (( public >= 0 ))
+          cat > stats.svg <<SVG
+          <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195">
+            <title>GitHub contributions in the last year: $total total, $private private, $public public</title>
+            <rect width="495" height="195" rx="6" fill="#0b2035"/>
+            <g font-family="Arial, sans-serif" text-anchor="middle" fill="#fff">
+              <text x="247" y="29" font-size="17" font-weight="bold">Contributions · Last year</text>
+              <g font-size="30" font-weight="bold">
+                <text x="83" y="79">$total</text>
+                <text x="247" y="79" fill="#ffb960">$private</text>
+                <text x="412" y="79">$public</text>
+              </g>
+              <g fill="#63ead0" font-size="15" font-weight="bold">
+                <text x="83" y="105">Total</text>
+                <text x="247" y="105">Private</text>
+                <text x="412" y="105">Public</text>
+              </g>
+              <path d="M165 49v61M330 49v61M24 127h447" stroke="#36576a"/>
+              <text x="247" y="151" font-size="13" fill="#c5d9e6">Public activity</text>
+              <text x="247" y="176" font-size="15">$commits commits · $prs PRs · $issues issues · $reviews reviews</text>
+            </g>
+          </svg>
+          SVG
+          endpoint="repos/$GITHUB_REPOSITORY/contents/assets/stats.svg"
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/assets" --jq '.[] | select(.name == "stats.svg") | .sha')
+          if [[ "$sha" == "$(git hash-object stats.svg)" ]]; then exit 0; fi
+          args=()
+          if [[ -n "$sha" ]]; then args+=(-f "sha=$sha"); fi
+          gh api --silent -X PUT "$endpoint" "${args[@]}" \
+            -f message='chore: refresh anonymous profile stats' -f content="$(base64 -w0 stats.svg)"
