@@ -63,8 +63,17 @@ For a separate delivery app, I animated the driver’s progress along the route,
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rhobie07&amp;custom_title=Public%20GitHub%20Stats&amp;card_width=495&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=0b2035&amp;title_color=63ead0&amp;text_color=ffffff&amp;icon_color=ffb960" alt="Robert Camarillo's public GitHub stars, commits, pull requests, issues and repositories contributed to">
+  <img src="./assets/stats.svg" alt="Robert Camarillo's contributions over the past year, including anonymous private contributions and a public activity breakdown">
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Rhobie07&amp;hide_border=true&amp;background=0B2035&amp;ring=50E3C2&amp;fire=FFB960&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=63EAD0&amp;sideLabels=63EAD0&amp;dates=C5D9E6" alt="Robert Camarillo's total contributions, current streak and longest streak">
 </p>
+
+<details>
+<summary>More public GitHub stats</summary>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rhobie07&amp;custom_title=Public%20GitHub%20Stats&amp;card_width=495&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=0b2035&amp;title_color=63ead0&amp;text_color=ffffff&amp;icon_color=ffb960" alt="Robert Camarillo's public GitHub stars, commits, pull requests, issues and repositories contributed to">
+</p>
+
+</details>
