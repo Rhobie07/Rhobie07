@@ -65,6 +65,13 @@ For a separate delivery app, I animated the driver’s progress along the route,
 <p align="center">
   <img src="./assets/stats.svg" alt="Robert Camarillo's contributions over the past year, including anonymous private contributions and a public activity breakdown">
 </p>
+
+<p align="center">
+  <strong>Private repository activity</strong><br>
+  <strong>1,619</strong> commits on default branches &nbsp;·&nbsp; <strong>487</strong> pull requests opened<br>
+  <sub>Snapshot: Dec 14, 2025 – Dec 18, 2026 · Includes open, closed, and merged PRs</sub>
+</p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Rhobie07&amp;hide_border=true&amp;background=0B2035&amp;ring=50E3C2&amp;fire=FFB960&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=63EAD0&amp;sideLabels=63EAD0&amp;dates=C5D9E6" alt="Robert Camarillo's total contributions, current streak and longest streak">
 </p>
