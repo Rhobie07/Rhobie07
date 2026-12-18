@@ -71,8 +71,8 @@ For a separate delivery app, I animated the driver’s progress along the route,
 </p>
 
 <p align="center">
-  <img src="./assets/languages.svg" alt="Languages ranked by lines I added in solo-authored commits across public and private repositories"><br>
-  <sub>All-time additions on default branches. Excludes forks, merges, co-authored commits, and common generated and vendored files.</sub>
+  <img src="./assets/languages.svg?v=lines" alt="My all-time lines added and deleted, with languages ranked by additions across public and private repositories"><br>
+  <sub>Source lines in my solo-authored commits on default branches. Excludes forks, merges, and common generated and vendored files.</sub>
 </p>
 
 <p align="center">
