@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="174" viewBox="0 0 495 174">
+  <title>Private activity: 1,619 commits on default branches and 487 pull requests opened</title>
+  <rect width="495" height="174" rx="6" fill="#0b2035"/>
+  <g font-family="Arial, sans-serif" fill="#fff" text-anchor="middle">
+    <g transform="translate(122 13)" stroke="#ffb960" stroke-width="2" fill="none">
+      <rect x="1" y="8" width="14" height="11" rx="2"/>
+      <path d="M4 8V5a4 4 0 0 1 8 0v3"/>
+    </g>
+    <text x="261" y="29" font-size="17" font-weight="bold">Private repository activity</text>
+    <rect x="16" y="45" width="225" height="86" rx="12" fill="#103c46" stroke="#247069"/>
+    <rect x="254" y="45" width="225" height="86" rx="12" fill="#142f4c" stroke="#325d85"/>
+    <g fill="none" stroke-width="2.5" stroke-linecap="round">
+      <g stroke="#63ead0" transform="translate(43 78)">
+        <circle r="7"/><path d="M-14 0h7m14 0h7"/>
+      </g>
+      <g stroke="#81ccff" transform="translate(277 66)">
+        <circle cx="3" cy="3" r="3"/><circle cx="3" cy="21" r="3"/><circle cx="21" cy="21" r="3"/>
+        <path d="M3 6v12M21 18V9q0-6-6-6h-4m4-3-4 3 4 4"/>
+      </g>
+    </g>
+    <g font-size="29" font-weight="bold">
+      <text x="94" y="88" fill="#63ead0">1,619</text>
+      <text x="332" y="88" fill="#81ccff">487</text>
+    </g>
+    <g font-size="15" font-weight="bold">
+      <text x="184" y="84">Commits</text>
+      <text x="416" y="84">PRs opened</text>
+    </g>
+    <g font-size="13" fill="#c5d9e6">
+      <text x="128" y="114">Default branches</text>
+      <text x="366" y="114">Open, closed and merged</text>
+      <text x="247" y="156">Dec 14, 2025 – Dec 18, 2026 · Updated daily</text>
+    </g>
+  </g>
+</svg>
