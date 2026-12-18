@@ -71,6 +71,11 @@ For a separate delivery app, I animated the driver’s progress along the route,
 </p>
 
 <p align="center">
+  <img src="./assets/languages.svg" alt="Most used languages by code size across public and private repositories"><br>
+  <sub>GitHub Linguist measures all code in non-fork repositories where I’ve committed to the default branch, including teammates’ code.</sub>
+</p>
+
+<p align="center">
   <img src="https://streak-stats.demolab.com?user=Rhobie07&amp;hide_border=true&amp;background=0B2035&amp;ring=50E3C2&amp;fire=FFB960&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=63EAD0&amp;sideLabels=63EAD0&amp;dates=C5D9E6" alt="Robert Camarillo's total contributions, current streak and longest streak">
 </p>
 
