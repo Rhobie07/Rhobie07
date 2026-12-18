@@ -12,7 +12,7 @@
 
 I build ride-hailing and delivery apps for passengers, drivers, and dispatch teams. At UTOL, I’ve worked on both sides of a ride, from choosing a pickup point to finding the trip receipt. I also build the web tools that help teams manage bookings, payments, and registrations.
 
-[Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#open-source-contributions) · [Projects](#selected-projects) · [Tools](#tools-i-use)
+[Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#-open-source-contributions) · [Projects](#-selected-projects) · [Tools](#-tools-i-use)
 
 ## <img src="./assets/merge.svg" alt=""> Open Source Contributions
 
