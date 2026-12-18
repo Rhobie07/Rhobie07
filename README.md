@@ -12,7 +12,7 @@
 
 I build ride-hailing and delivery apps for passengers, drivers, and dispatch teams. At UTOL, I’ve worked on both sides of a ride, from choosing a pickup point to finding the trip receipt. I also build the web tools that help teams manage bookings, payments, and registrations.
 
-[Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#-open-source-contributions) · [Projects](#-selected-projects) · [Tools](#-tools-i-use)
+[Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#-open-source-contributions) · [Projects](#-selected-projects) · [Tools](#-tools-i-use) · [GitHub stats](#github-stats)
 
 ## <img src="./assets/merge.svg" alt=""> Open Source Contributions
 
@@ -59,3 +59,12 @@ For a separate delivery app, I animated the driver’s progress along the route,
 | Maps & live updates | Google Maps, Geolocator, route polylines, Ably Pub/Sub, Firebase Cloud Messaging, local notifications |
 | Quality & monitoring | Flutter unit, widget, golden, and integration tests, Widgetbook, Playwright, Vitest, React Testing Library, Firebase Crashlytics, Firebase Performance Monitoring, Sentry |
 | Design & delivery | Figma, Git, GitHub Actions, GitHub Pages, Dependabot, mise, Gradle, Swift Package Manager |
+
+## GitHub stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Rhobie07&amp;custom_title=Public%20GitHub%20Stats&amp;card_width=495&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;disable_animations=true&amp;bg_color=0b2035&amp;title_color=63ead0&amp;text_color=ffffff&amp;icon_color=ffb960" alt="Robert Camarillo's public GitHub stars, commits, pull requests, issues and repositories contributed to">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Rhobie07&amp;hide_border=true&amp;background=0B2035&amp;ring=50E3C2&amp;fire=FFB960&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=63EAD0&amp;sideLabels=63EAD0&amp;dates=C5D9E6" alt="Robert Camarillo's total contributions, current streak and longest streak">
+</p>
