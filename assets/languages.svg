@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="244" viewBox="0 0 495 244">
-<title>Most used languages by lines added in my solo-authored commits</title>
-<rect width="495" height="244" rx="6" fill="#0b2035"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="346" viewBox="0 0 495 346">
+<title>My solo-authored code: 549,324 lines added and 246,030 deleted</title>
+<rect width="495" height="346" rx="6" fill="#0b2035"/>
 <g font-family="Arial, sans-serif" fill="#fff" text-anchor="middle">
 <text x="247" y="30" font-size="18" font-weight="bold">Most used languages</text>
 <text x="247" y="52" font-size="13" fill="#c5d9e6">My lines added · Public and private repositories</text>
@@ -43,4 +43,14 @@
 <text x="211" y="17" font-size="15" font-weight="bold" text-anchor="end" fill="#FFB960">1.4%</text>
 </g>
 <text x="247" y="225" fill="#c5d9e6" font-size="13">Other languages · 4.5%</text>
+<rect x="20" y="243" width="222" height="84" rx="12" fill="#103c46" stroke="#247069"/>
+<rect x="253" y="243" width="222" height="84" rx="12" fill="#392b40" stroke="#824457"/>
+<g font-weight="bold" font-size="25">
+<text x="131" y="281" fill="#63ead0">+549,324</text>
+<text x="364" y="281" fill="#ff9b9b">−246,030</text>
+</g>
+<g font-size="14">
+<text x="131" y="308">Lines added</text>
+<text x="364" y="308">Lines deleted</text>
+</g>
 </g></svg>
