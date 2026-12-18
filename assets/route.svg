@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220">
+  <title>Robert Camarillo — Flutter and web developer</title>
+  <defs>
+    <pattern id="streets" width="112" height="86" patternUnits="userSpaceOnUse" patternTransform="rotate(-29)">
+      <path d="M0 1H112M1 0V86M56 0V86M0 47H56" fill="none" stroke="#214155" stroke-width="3"/>
+    </pattern>
+    <linearGradient id="fade"><stop stop-color="#0b2035"/><stop offset=".48" stop-color="#0b2035"/><stop offset=".76" stop-color="#0b2035" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect width="960" height="220" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="220" fill="#0b2035"/>
+    <rect width="960" height="220" fill="url(#streets)"/>
+    <path d="M508 250L680 156Q730 126 755 154T830 173L994 82M632 -18L789 248" stroke="#31546a" stroke-width="8" fill="none"/>
+    <rect width="960" height="220" fill="url(#fade)"/>
+    <path d="M592 164L674 119Q683 114 689 124L710 161Q716 171 726 165L861 90" fill="none" stroke="#50e3c2" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="592" cy="164" r="19" fill="#50e3c2" opacity=".2"/>
+    <circle cx="592" cy="164" r="9" fill="#0b2035" stroke="#50e3c2" stroke-width="5"/>
+    <g transform="translate(785 132) rotate(61)"><circle r="21" fill="#0b2035" stroke="#76caff" stroke-width="2"/><path d="M0 -13L10 10L0 6L-10 10Z" fill="#fff"/></g>
+    <path d="M861 93Q834 64 834 50A27 27 0 0 1 888 50Q888 64 861 93" fill="#ffb960"/>
+    <circle cx="861" cy="50" r="10" fill="#0b2035"/>
+    <g font-family="Arial, sans-serif">
+      <text x="48" y="108" fill="#fff" font-weight="700" font-size="56" letter-spacing="-1.5">Robert Camarillo</text>
+      <text x="51" y="154" fill="#63ead0" font-size="28" font-weight="600">Flutter &amp; Web Developer</text>
+    </g>
+  </g>
+</svg>

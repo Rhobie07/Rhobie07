@@ -1,18 +1,26 @@
-# Robert Camarillo
+<p align="center">
+  <img src="./assets/route.svg" width="100%" alt="Robert Camarillo — Flutter and web developer">
+</p>
 
-**Flutter & web developer** · Dart, React, TypeScript & Next.js
+<p align="center">
+  <img src="./assets/flutter.svg" alt="Flutter">
+  <img src="./assets/dart.svg" alt="Dart">
+  <img src="./assets/react.svg" alt="React">
+  <img src="./assets/typescript.svg" alt="TypeScript">
+  <img src="./assets/nextdotjs.svg" alt="Next.js">
+</p>
 
 I build ride-hailing and delivery apps for passengers, drivers, and dispatch teams. At UTOL, I’ve worked on both sides of a ride, from choosing a pickup point to finding the trip receipt. I also build the web tools that help teams manage bookings, payments, and registrations.
 
 [Portfolio source](https://github.com/Rhobie07/MyWebProfile) · [Open source](#open-source-contributions) · [Projects](#selected-projects) · [Tools](#tools-i-use)
 
-## Open Source Contributions
+## <img src="./assets/merge.svg" alt=""> Open Source Contributions
 
-**[Ably Pub/Sub for Flutter · PR #616](https://github.com/ably/ably-pubsub-flutter/pull/616)** — Merged
+**[Ably Pub/Sub for Flutter · PR #616](https://github.com/ably/ably-pubsub-flutter/pull/616)** &nbsp; <img src="./assets/merged.svg" alt="Merged" align="absmiddle">
 
 I tightened type checks in the Android Java bridge that passes messages between Flutter and the native SDK. That eliminated **52 compiler warnings** without changing the message format. Both debug and release builds passed with warnings treated as errors.
 
-## What I worked on at UTOL
+## <img src="./assets/travel.svg" alt=""> What I worked on at UTOL
 
 - **Passenger app** — Improved route search, pickup pin confirmation, live tracking, and in-trip chat. Worked on vouchers, fare details, ratings, receipts, rebooking, and trip sharing.
 - **Driver app** — Built fleet invitations and membership screens, rewards, and referrals. Adapted ride offers, pickup instructions, wallet forms, and SOS controls for different screen sizes.
@@ -24,11 +32,11 @@ I tightened type checks in the Android Java bridge that passes messages between 
 
 I moved large map responses off Flutter’s UI isolate, added privacy-conscious crash reporting, and migrated iOS plugins to Swift Package Manager. I also set up Widgetbook previews and visual regression tests for passenger receipts and driver offer countdowns, plus Playwright tests for dispatch and registration.
 
-## Delivery and payments
+## <img src="./assets/parcel.svg" alt=""> Delivery and payments
 
 For a separate delivery app, I animated the driver’s progress along the route, added wallet payments and post-delivery tips, and combined activity history into one feed. I also integrated push notifications and added permission prompts and connectivity notices.
 
-## Selected projects
+## <img src="./assets/projects.svg" alt=""> Selected projects
 
 | Project | What I built |
 | --- | --- |
@@ -38,7 +46,9 @@ For a separate delivery app, I animated the driver’s progress along the route,
 | [React e-commerce exercises](https://github.com/Rhobie07/React-course) | Product browsing, cart quantities, checkout totals, and tests for shopping interactions and payment calculations. |
 | [Flutter web gallery](https://github.com/Rhobie07/SampleWebHomePage2) | An animated photo carousel with autoplay, manual navigation, and map directions. |
 
-## Tools I use
+## <img src="./assets/tools.svg" alt=""> Tools I use
+
+<img src="./assets/firebase.svg" alt="Firebase"> <img src="./assets/supabase.svg" alt="Supabase"> <img src="./assets/githubactions.svg" alt="GitHub Actions">
 
 | Area | Technologies |
 | --- | --- |
