@@ -71,8 +71,8 @@ For a separate delivery app, I animated the driver’s progress along the route,
 </p>
 
 <p align="center">
-  <img src="./assets/languages.svg" alt="Most used languages by code size across public and private repositories"><br>
-  <sub>GitHub Linguist measures all code in non-fork repositories where I’ve committed to the default branch, including teammates’ code.</sub>
+  <img src="./assets/languages.svg" alt="Languages ranked by lines I added in solo-authored commits across public and private repositories"><br>
+  <sub>All-time additions on default branches. Excludes forks, merges, co-authored commits, and common generated and vendored files.</sub>
 </p>
 
 <p align="center">
